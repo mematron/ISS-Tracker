@@ -44,7 +44,6 @@ The aesthetic was inspired by real and imaginary interfaces — the kind of disp
 
 ## Demo
 
-[![Orbital Demo 1](https://img.youtube.com/vi/lVaSiyoWAwA/0.jpg)](https://www.youtube.com/watch?v=lVaSiyoWAwA&t=122s)
 [![Orbital Demo 2](https://img.youtube.com/vi/JzaEnWLwKNg/0.jpg)](https://www.youtube.com/watch?v=JzaEnWLwKNg&t=156s)
 
 ---
