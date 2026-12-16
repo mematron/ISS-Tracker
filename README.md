@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" alt="ISS-Tracker icon">
+
 # Orbital
 ### Real-Time ISS Tracker
 
