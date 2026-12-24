@@ -25,7 +25,7 @@ All telemetry displayed in the upper left, refreshed every 10 seconds.
 The visuals are intentional. No clutter, no photorealism — everything is drawn in values of gray against a dark field.
 
 - **Earth map** — hand-traced contour drawing of the continents and major oceans. Started from a flattened projection, simplified down to clean outlines.
-- **ISS icon** — a custom silhouette illustration of the station. Scalable with `+` / `−` keys.
+- **ISS icon** — a custom silhouette illustration of the station. Scalable with `+`/`−` keys.
 - **Target reticle** — a circle around the ISS icon so your eye lands on it immediately.
 - **Window** — fully resizable. The map and station scale with it.
 
@@ -48,6 +48,8 @@ The aesthetic was inspired by real and imaginary interfaces — the kind of disp
 
 [![Orbital Demo 2](https://img.youtube.com/vi/JzaEnWLwKNg/0.jpg)](https://www.youtube.com/watch?v=JzaEnWLwKNg&t=156s)
 
+The demo's narration is AI generated. I fed the source code to Google NotebookLM, which summarized it and turned it into a podcast style conversation.
+
 ---
 
 ## Download
@@ -59,4 +61,3 @@ See [Releases](../../releases) for the Windows binary.
 ## Part of the mematron ecosystem
 
 [ardorlyceum.itch.io](https://ardorlyceum.itch.io) · [linktr.ee/mematron](https://linktr.ee/mematron)
-
